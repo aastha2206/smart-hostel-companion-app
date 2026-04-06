@@ -1,0 +1,14 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.build/
+.idea/
+.vscode/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+build/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
